@@ -6,285 +6,249 @@
 <title>Salón</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1c1220;--ivory:#faf6f1;--stone:#efe7df;--gold:#a8834c;--goldL:#d9bd8c;--muted:#6b5f66;--line:rgba(28,18,32,.16);
---d:"Bodoni Moda",Georgia,"Times New Roman",serif;--s:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+:root{--ink:#1c1220;--iv:#faf6f1;--st:#efe7df;--gold:#a8834c;--gl:#d9bd8c;--mu:#6b5f66;--ln:rgba(28,18,32,.16);
+--d:"Bodoni Moda",Georgia,serif;--s:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
-html{background:var(--ivory);scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 92px)}
-body{margin:0;background:var(--ivory);color:var(--ink);font:400 16px/1.65 var(--s)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ivory);z-index:40}
+html{background:var(--iv);scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 92px)}
+body{margin:0;background:var(--iv);color:var(--ink);font:400 16px/1.65 var(--s)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--iv);z-index:40}
 a{color:inherit;text-decoration:none}
-a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--ivory);border-bottom:1px solid var(--line)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--iv);border-bottom:1px solid var(--ln)}
 .r1{max-width:760px;margin:0 auto;padding:10px 20px 2px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .brand{font:500 1.1rem var(--d);letter-spacing:.04em}
-.pill{border:1px solid var(--ink);padding:8px 18px;font:500 .78rem var(--s);letter-spacing:.14em;text-transform:uppercase}
+.pill{border:1px solid var(--ink);padding:8px 18px;font:500 .76rem var(--s);letter-spacing:.14em;text-transform:uppercase}
 .top nav{display:flex;gap:22px;overflow-x:auto;max-width:760px;margin:0 auto;padding:6px 20px 10px;scrollbar-width:none}
 .top nav::-webkit-scrollbar{display:none}
-.top nav a{flex:none;font:400 .9rem var(--s);color:var(--muted)}
+.top nav a{flex:none;font-size:.9rem;color:var(--mu)}
 .wrap{max-width:760px;margin:0 auto;padding:0 24px}
-.hero{position:relative;min-height:600px;min-height:calc(100svh - 96px);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;
-background:radial-gradient(ellipse at 80% 0,rgba(217,189,140,.28),transparent 55%),linear-gradient(165deg,#1c1220,#33193d 60%,#4a2548);overflow:hidden}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,26,.55),rgba(20,10,26,.35) 40%,rgba(20,10,26,.78))}
-.hin{position:relative;z-index:2;padding:48px 24px;max-width:560px}
-.lgbox{width:min(240px,70%);margin:0 auto 26px}
-.lg{width:100%;height:auto;display:block}
-.lgimg{width:100%;height:auto;display:block;max-height:140px;object-fit:contain}
-.kick{font:italic 400 1.15rem var(--d);color:var(--goldL);margin:0 0 12px}
+.hero{min-height:calc(100svh - 96px);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:radial-gradient(ellipse at 80% 0,rgba(217,189,140,.3),transparent 55%),linear-gradient(165deg,#1c1220,#33193d 60%,#4a2548)}
+.hin{padding:48px 24px;max-width:560px}
+.lgbox{width:min(250px,72%);margin:0 auto 24px}
+.lg,.lgimg{width:100%;height:auto;display:block}
+.lgimg{max-height:140px;object-fit:contain}
+.kick{font:italic 400 1.15rem var(--d);color:var(--gl);margin:0 0 12px}
 .hero h1{font:500 clamp(2.3rem,11vw,3.9rem)/1.06 var(--d);margin:0}
 .sub{margin:18px auto 0;max-width:36ch;color:#eadbe9;font-weight:300}
-.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
-.btn{padding:15px 30px;font:500 .8rem var(--s);letter-spacing:.15em;text-transform:uppercase;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;border-radius:2px}
-.btn.gold{background:var(--goldL);border-color:var(--goldL);color:#1c1220}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.btn{display:inline-block;padding:15px 28px;font:500 .78rem var(--s);letter-spacing:.15em;text-transform:uppercase;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;border-radius:2px;text-align:center}
+.btn.gold{background:var(--gl);border-color:var(--gl);color:#1c1220}
 .btn.ghost{border-color:rgba(255,255,255,.7);color:#fff}
 .btn.dark{background:var(--ink);color:#fff}
-.sec{padding:76px 0}
-.sec.stone{background:var(--stone)}
-.sec.dark{background:var(--ink);color:#f1e4ee}
+.sec{padding:74px 0}
+.sec.st{background:var(--st)}
+.sec.dk{background:var(--ink);color:#f1e4ee}
 h2{font:500 2.1rem/1.12 var(--d);margin:0 0 10px}
-.dark h2{color:#fff}
-.intro{margin:0 0 28px;color:var(--muted);max-width:48ch}
-.dark .intro{color:#cdb8cd}
+.dk h2{color:#fff}
+.intro{margin:0 0 26px;color:var(--mu);max-width:48ch}
+.dk .intro{color:#cdb8cd}
 .rule{width:44px;height:1px;background:var(--gold);margin:0 0 22px}
-.about-img{margin:0 0 30px}
-.about-img img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-.about p{margin:0 0 18px}
+.about p{margin:0 0 16px}
 .about .lead{font:italic 400 1.4rem/1.4 var(--d)}
-.pillars{display:grid;gap:22px;margin-top:34px}
-.pillars div{border-top:1px solid var(--gold);padding-top:14px}
-.pillars b{display:block;font:500 1.2rem var(--d);margin-bottom:2px}
-.pillars span{color:var(--muted);font-size:.96rem}
-.tabs{display:flex;gap:24px;overflow-x:auto;margin:0 0 20px;border-bottom:1px solid var(--line);scrollbar-width:none}
+.vid{max-width:340px;margin:0 auto;aspect-ratio:9/16;background:#000;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover;display:block}
+.soon{width:100%;height:100%;background:#33193d center/cover;display:flex;align-items:flex-end;justify-content:center}
+.soon span{background:rgba(28,18,32,.8);color:#fff;width:100%;padding:14px;text-align:center;font-size:.9rem}
+.tabs{display:flex;gap:24px;overflow-x:auto;margin:0 0 20px;border-bottom:1px solid var(--ln);scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:none;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);padding:10px 0;margin-bottom:-1px;font:500 .95rem var(--s);cursor:pointer}
+.tab{flex:none;border:0;border-bottom:2px solid transparent;background:none;color:var(--mu);padding:10px 0;margin-bottom:-1px;font:500 .95rem var(--s);cursor:pointer}
 .tab[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--gold)}
-.svc{display:flex;align-items:baseline;gap:10px;padding:15px 0;border-bottom:1px solid var(--line)}
-.svc strong{font:500 1.08rem var(--s)}
-.svc small{display:block;color:var(--muted);font-size:.88rem;font-weight:300}
-.dots{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-4px);min-width:14px}
-.pr{font:500 1.05rem var(--s);white-space:nowrap}
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.svc{display:flex;align-items:baseline;gap:10px;padding:15px 0;border-bottom:1px solid var(--ln)}
+.svc strong{font-weight:500;font-size:1.08rem}
+.svc small{display:block;color:var(--mu);font-size:.88rem;font-weight:300}
+.dots{flex:1;border-bottom:1px dotted var(--ln);transform:translateY(-4px);min-width:14px}
+.pr{font-weight:500;white-space:nowrap}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .tile{margin:0}
 .tile img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#e6dbd1}
-.tile figcaption{font:italic 400 1rem var(--d);margin-top:6px;text-align:center}
-.note{grid-column:1/-1;color:var(--muted);text-align:center;margin:10px 0}
+.tile figcaption{font:italic 400 1.02rem var(--d);margin-top:6px;text-align:center}
 .team{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.pt{position:relative;aspect-ratio:3/4;background:linear-gradient(165deg,#33193d,#1c1220);display:flex;align-items:center;justify-content:center;font:400 3.4rem var(--d);color:var(--goldL);overflow:hidden}
+.pt{position:relative;aspect-ratio:3/4;background:linear-gradient(165deg,#33193d,#1c1220);display:flex;align-items:center;justify-content:center;font:400 3.4rem var(--d);color:var(--gl);overflow:hidden}
 .pt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .mem b{display:block;font:500 1.2rem var(--d);margin-top:10px}
-.mem span{color:var(--muted);font-size:.92rem}
-.steps{display:grid;gap:22px}
-.step{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
-.step i{font:italic 400 1.8rem/1 var(--d);color:var(--gold);font-style:normal}
-.step b{display:block;font:500 1.2rem var(--d)}
-.step span{color:var(--muted)}
+.mem span{color:var(--mu);font-size:.92rem}
+.prog{color:var(--gl);font-size:.85rem;letter-spacing:.12em;margin:0 0 10px}
+.qq{font:500 1.5rem/1.25 var(--d);margin:0 0 18px;color:#fff}
+.opt{display:block;width:100%;text-align:left;margin:0 0 10px;padding:16px;background:#2a1833;color:#fff;border:1px solid rgba(255,255,255,.25);font:400 1rem var(--s);cursor:pointer;border-radius:2px}
+.res h3{font:500 1.6rem var(--d);margin:0 0 8px;color:#fff}
+.res p{color:#e6d3e4;margin:0 0 20px}
 .pk{border:1px solid rgba(217,189,140,.5);padding:26px;margin-bottom:16px}
 .pk h3{font:500 1.5rem var(--d);margin:0;color:#fff}
-.pk .pp{font:italic 400 1.2rem var(--d);color:var(--goldL);margin:2px 0 12px}
+.pk .pp{font:italic 400 1.2rem var(--d);color:var(--gl);margin:2px 0 12px}
 .pk ul{margin:0 0 20px;padding-left:18px;color:#e6d3e4}
-.prod{padding:18px 0;border-bottom:1px solid var(--line)}
-.prod:last-child{border-bottom:0}
-.prod b{display:block;font:500 1.3rem var(--d)}
-.prod span{color:var(--muted)}
-.quote{margin:0 0 24px;padding:0 0 24px;border-bottom:1px solid var(--line)}
-.quote p{font:italic 400 1.3rem/1.45 var(--d);margin:0 0 8px}
-.quote cite{font-style:normal;color:var(--muted);font-size:.92rem}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{font:500 1.05rem var(--s);cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-details p{margin:10px 0 0;color:var(--muted)}
+.avg{font:500 1.15rem var(--s);margin:0 0 22px}
+.stars{color:var(--gold);letter-spacing:2px}
+.rv-i{border-bottom:1px solid var(--ln);padding:14px 0}
+.rv-i b{font-weight:500}.rv-i small{color:var(--mu)}
+.rv-i p{margin:6px 0 0}
+.pick{display:flex;gap:6px;margin:6px 0 14px}
+.pick button{background:none;border:0;font-size:2rem;line-height:1;color:var(--gold);cursor:pointer;padding:2px}
 .form{display:grid;gap:14px}
-.form label{display:grid;gap:6px;font:500 .9rem var(--s);color:#e6d3e4}
-.form select,.form input{width:100%;padding:14px;border-radius:2px;border:1px solid rgba(255,255,255,.28);background:#2a1833;color:#fff;font:400 1rem var(--s)}
-.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-#msg{min-height:1.4em;color:var(--goldL);margin:0}
+.form label{display:grid;gap:6px;font-weight:500;font-size:.9rem}
+.form select,.form input,.form textarea{width:100%;padding:14px;border-radius:2px;border:1px solid var(--ln);background:#fff;color:var(--ink);font:400 1rem var(--s)}
+.dk .form label{color:#e6d3e4}
+.dk .form select,.dk .form input{background:#2a1833;color:#fff;border-color:rgba(255,255,255,.28)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.msg{min-height:1.4em;margin:0;color:var(--gold)}
+.dk .msg{color:var(--gl)}
 .info{text-align:center}
 .info p{margin:6px 0}
-.soc{display:flex;gap:12px;justify-content:center;margin:26px 0 8px}
-.soc a{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center}
-footer{background:var(--ink);color:#cdb8cd;text-align:center;font-size:.86rem;padding:40px 24px 100px}
+footer{background:var(--ink);color:#cdb8cd;text-align:center;font-size:.86rem;padding:40px 24px 250px}
 footer .lgbox{width:min(200px,60%);margin-bottom:14px}
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:54px;height:54px;border-radius:50%;background:var(--ink);color:var(--goldL);border:1px solid var(--goldL);display:flex;align-items:center;justify-content:center;z-index:35}
-@media(min-width:760px){.gal{grid-template-columns:repeat(3,1fr)}.team{grid-template-columns:repeat(4,1fr)}.pillars{grid-template-columns:repeat(3,1fr)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.dock{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;z-index:35}
+.dock a{width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--gl);border:1px solid var(--gl);display:flex;align-items:center;justify-content:center}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media(min-width:760px){.gal{grid-template-columns:repeat(3,1fr)}.team{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 <div class="top"><div class="r1"><span class="brand" id="brand"></span><a class="pill" data-wa target="_blank" rel="noopener">Reservar</a></div>
-<nav><a href="#salon">El salón</a><a href="#servicios">Servicios</a><a href="#galeria">Trabajos</a><a href="#equipo">Equipo</a><a href="#visita">Tu visita</a><a href="#paquetes">Paquetes</a><a href="#reservar">Reserva</a><a href="#contacto">Contacto</a></nav></div>
+<nav><a href="#salon">El salón</a><a href="#video">Video</a><a href="#servicios">Servicios</a><a href="#galeria">Trabajos</a><a href="#equipo">Equipo</a><a href="#diagnostico">Diagnóstico</a><a href="#paquetes">Paquetes</a><a href="#resenas">Reseñas</a><a href="#reservar">Reserva</a><a href="#contacto">Contacto</a></nav></div>
 
-<header class="hero" id="hero"><div class="hin">
-  <div class="lgbox" id="heroLogo"></div>
-  <p class="kick" id="kick"></p>
-  <h1 id="title"></h1>
-  <p class="sub" id="sub"></p>
-  <div class="btns"><a class="btn gold" data-wa target="_blank" rel="noopener">Reservar cita</a><a class="btn ghost" href="#servicios">Ver servicios</a></div>
-</div></header>
+<header class="hero"><div class="hin"><div class="lgbox" id="heroLogo"></div><p class="kick" id="kick"></p><h1 id="title"></h1><p class="sub" id="sub"></p>
+<div class="btns"><a class="btn gold" data-wa target="_blank" rel="noopener">Reservar cita</a><a class="btn ghost" href="#diagnostico">Descubre tu look</a></div></div></header>
 
-<section class="sec about" id="salon"><div class="wrap"><h2 id="aboutT"></h2><div class="rule"></div><div class="about-img" id="aboutImg"></div><div id="about"></div><div class="pillars" id="pillars"></div></div></section>
+<section class="sec about rv" id="salon"><div class="wrap"><h2 id="aboutT"></h2><div class="rule"></div><div id="about"></div></div></section>
+<section class="sec st rv" id="video"><div class="wrap"><h2>Conoce el salón</h2><p class="intro">Un saludo de nuestro equipo y cómo llegar.</p><div class="vid" id="vid"></div></div></section>
+<section class="sec rv" id="servicios"><div class="wrap"><h2>Servicios</h2><p class="intro">Elige una categoría y toca un servicio para reservarlo por WhatsApp.</p><div class="tabs" id="svTabs"></div><div id="svList"></div></div></section>
+<section class="sec st rv" id="galeria"><div class="wrap"><h2>Nuestros cortes</h2><p class="intro">Estilos para mujer y para hombre, trabajados a medida.</p><div class="tabs" id="gTabs"></div><div class="gal" id="gal"></div></div></section>
+<section class="sec rv" id="equipo"><div class="wrap"><h2>El equipo</h2><p class="intro">Profesionales que escuchan antes de crear.</p><div class="team" id="team"></div></div></section>
+<section class="sec dk rv" id="diagnostico"><div class="wrap"><h2>Descubre tu look ideal</h2><p class="intro">Tres preguntas rápidas y te recomendamos el servicio perfecto.</p><div id="quiz"></div></div></section>
+<section class="sec st rv" id="paquetes"><div class="wrap"><h2>Paquetes</h2><p class="intro">Experiencias completas para ocasiones especiales.</p><div id="packs"></div></div></section>
 
-<section class="sec stone" id="servicios"><div class="wrap"><h2>Servicios</h2><p class="intro">Elige una categoría y toca un servicio para reservarlo por WhatsApp.</p><div class="tabs" id="svTabs"></div><div id="svList"></div></div></section>
+<section class="sec rv" id="resenas"><div class="wrap"><h2>Reseñas</h2><p class="avg" id="avg"></p><div id="rvList"></div>
+<h3 style="font:500 1.4rem var(--d);margin:30px 0 4px">Cuéntanos tu experiencia</h3>
+<div class="pick" id="pick" role="group" aria-label="Calificación"></div>
+<div class="form"><label>Tu nombre<input id="rName" autocomplete="name"></label><label>Tu comentario<textarea id="rText" rows="3"></textarea></label><p class="msg" id="rMsg"></p><button type="button" class="btn dark" id="rSend">Publicar reseña</button></div></div></section>
 
-<section class="sec" id="galeria"><div class="wrap"><h2>Nuestros trabajos</h2><p class="intro">Cabello de mujer y de hombre, trabajado a medida.</p><div class="tabs" id="gTabs"></div><div class="gal" id="gal"></div></div></section>
-
-<section class="sec stone" id="equipo"><div class="wrap"><h2>El equipo</h2><p class="intro">Profesionales que escuchan antes de crear.</p><div class="team" id="team"></div></div></section>
-
-<section class="sec" id="visita"><div class="wrap"><h2>Tu visita</h2><p class="intro">Así cuidamos cada detalle, de principio a fin.</p><div class="steps" id="steps"></div></div></section>
-
-<section class="sec dark" id="paquetes"><div class="wrap"><h2>Paquetes</h2><p class="intro">Experiencias completas para ocasiones especiales.</p><div id="packs"></div></div></section>
-
-<section class="sec stone"><div class="wrap"><h2>Productos profesionales</h2><p class="intro">Lleva a casa el cuidado del salón.</p><div id="prods"></div></div></section>
-
-<section class="sec" id="resenas" hidden><div class="wrap"><h2>Lo que dicen nuestras clientas</h2><div id="quotes"></div></div></section>
-
-<section class="sec stone"><div class="wrap"><h2>Preguntas frecuentes</h2><div id="faq"></div></div></section>
-
-<section class="sec dark" id="reservar"><div class="wrap"><h2>Reserva tu cita</h2><p class="intro">Completa los datos y se abrirá WhatsApp con tu solicitud lista para enviar.</p>
-<div class="form">
-<label>Tu nombre<input id="fName" autocomplete="name"></label>
-<label>Servicio<select id="fSvc"></select></label>
+<section class="sec dk rv" id="reservar"><div class="wrap"><h2>Reserva tu cita</h2><p class="intro">Completa los datos y se abrirá WhatsApp con tu solicitud lista para enviar.</p>
+<div class="form"><label>Tu nombre<input id="fName" autocomplete="name"></label><label>Servicio<select id="fSvc"></select></label>
 <div class="two"><label>Día<input type="date" id="fDate"></label><label>Hora<select id="fHour"></select></label></div>
-<p id="msg"></p>
-<button type="button" class="btn gold" id="send">Enviar por WhatsApp</button>
-</div></div></section>
+<p class="msg" id="msg"></p><button type="button" class="btn gold" id="send">Enviar por WhatsApp</button></div></div></section>
 
-<section class="sec info" id="contacto"><div class="wrap"><h2>Visítanos</h2><p id="hours"></p><p id="addr"></p>
-<div class="btns"><a class="btn dark" id="map" target="_blank" rel="noopener">Cómo llegar</a></div>
-<div class="soc" id="soc"></div></div></section>
-
+<section class="sec info rv" id="contacto"><div class="wrap"><h2>Visítanos</h2><p id="hours"></p><p id="addr"></p><div class="btns"><a class="btn dark" id="map" target="_blank" rel="noopener">Cómo llegar</a></div></div></section>
 <footer><div class="lgbox" id="footLogo"></div><span id="fnote"></span></footer>
-<a class="fab" data-wa id="fab" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp"></a>
+<div class="dock" id="dock"></div>
 
 <script>
-/* ===== DATOS DEL SALÓN: cambia todo esto para cada cliente ===== */
+document.documentElement.classList.add("js");
+/* ===== DATOS DEL SALÓN: cambia esto para cada cliente ===== */
 var NAME="Aurea Salón & Spa",INITIAL="A",LOGO_SUB="ESTILISMO Y BELLEZA",KICK="Cuenca, Ecuador",
-TITLE="El arte de cuidar tu cabello",
-SUB="Corte, color y tratamientos de alta peluquería, en un espacio pensado para ti.",
+TITLE="El arte de cuidar tu cabello",SUB="Corte, color y tratamientos de alta peluquería, en un espacio pensado para ti.",
 PHONE="593999999999",IG="https://instagram.com/tusalon",TT="https://tiktok.com/@tusalon",FB="https://facebook.com/tusalon",
 ADDRESS="Calle principal y secundaria, Cuenca, Ecuador",HOURS="Lunes a sábado, 10:00 a 19:00",
 HOURS_LIST=["10:00","11:00","12:00","13:00","14:00","15:00","16:00","17:00","18:00"],
-HERO_IMG="portada.jpg",SALON_IMG="salon.jpg",LOGO_IMG="logo.png";
+LOGO_IMG="logo.png",VIDEO_FILE="video.mp4",VIDEO_POSTER=ph(47,700);
 var ABOUT_TITLE="Un salón hecho para ti";
 var ABOUT=["En Aurea creemos que el cabello es una forma de expresión. Por eso cada visita comienza con una conversación: queremos entender tu estilo, tu rutina y lo que buscas antes de tomar las tijeras o preparar un color.",
-"Trabajamos con productos de línea profesional y técnicas actuales de corte, color y tratamiento, adaptadas a cada tipo de cabello. El resultado es un look que se ve natural, se mantiene fácil en casa y habla de ti.",
+"Trabajamos con productos de línea profesional y técnicas actuales de corte, color y tratamiento, adaptadas a cada tipo de cabello. El resultado es un look natural, fácil de mantener en casa y que habla de ti.",
 "Nuestro espacio está pensado para que te relajes: atención cercana, tiempos cuidados y un ambiente tranquilo para que cada servicio sea una pausa en tu día."];
-var PILLARS=[["Productos profesionales","Líneas de salón para proteger y cuidar tu cabello."],["Atención personalizada","Cada servicio se diseña a tu medida."],["Un espacio para ti","Un ambiente cómodo para desconectarte."]];
 var SERVICES={
- "Cabello":[["Corte dama","$15","Lavado y secado incluidos"],["Corte caballero","$8",""],["Peinado","$18",""],["Tinte de raíz","$30",""],["Mechas","desde $70",""],["Balayage","desde $90","Técnica de color natural"]],
- "Tratamientos":[["Hidratación profunda","$25",""],["Botox capilar","$45",""],["Keratina","desde $60",""],["Alisado orgánico","desde $80",""]],
- "Maquillaje":[["Maquillaje social","$30",""],["Peinado y maquillaje","$45",""],["Maquillaje de novia","desde $80","Con prueba previa"]],
- "Uñas":[["Manicure","$10",""],["Pedicure","$12",""],["Esmaltado en gel","$18",""],["Uñas acrílicas","$25",""]]};
-/* GALERÍA: ["texto opcional","archivo.jpg"]. Sube las fotos con estos nombres y aparecen solas. */
-var GALLERY={
- "Mujeres":[["","mujer1.jpg"],["","mujer2.jpg"],["","mujer3.jpg"],["","mujer4.jpg"],["","mujer5.jpg"],["","mujer6.jpg"]],
- "Hombres":[["","hombre1.jpg"],["","hombre2.jpg"],["","hombre3.jpg"],["","hombre4.jpg"],["","hombre5.jpg"],["","hombre6.jpg"]]};
-var TEAM=[["Valeria","Directora creativa","equipo1.jpg"],["Camila","Estilista","equipo2.jpg"],["Daniel","Barbero","equipo3.jpg"],["Lucía","Maquillaje y uñas","equipo4.jpg"]];
-var STEPS=[["Consulta","Escuchamos lo que buscas y evaluamos tu tipo de cabello."],["Diagnóstico","Elegimos las técnicas y los productos adecuados para ti."],["Servicio","Trabajamos con calma y atención al detalle."],["Cuidado en casa","Te recomendamos cómo mantener el resultado."]];
+"Cabello":[["Corte dama","$15","Lavado y secado incluidos"],["Corte caballero","$8",""],["Peinado","$18",""],["Tinte de raíz","$30",""],["Mechas","desde $70",""],["Balayage","desde $90","Técnica de color natural"]],
+"Tratamientos":[["Hidratación profunda","$25",""],["Botox capilar","$45",""],["Keratina","desde $60",""],["Alisado orgánico","desde $80",""]],
+"Maquillaje":[["Maquillaje social","$30",""],["Peinado y maquillaje","$45",""],["Maquillaje de novia","desde $80","Con prueba previa"]],
+"Uñas":[["Manicure","$10",""],["Pedicure","$12",""],["Esmaltado en gel","$18",""],["Uñas acrílicas","$25",""]]};
+/* Fotos de prueba: [nombre, número]. Si una foto muestra a un hombre en "Mujeres" (o al revés), cambia ese número (1 a 70). Para fotos reales pon el nombre del archivo, ej. "corte1.jpg" */
+var GALLERY={"Mujeres":[["Balayage miel",5],["Melena larga en capas",25],["Bob moderno",49],["Ondas suaves",9],["Castaño chocolate",16],["Rubio perlado",20]],
+"Hombres":[["Corte clásico",12],["Fade moderno",13],["Texturizado",52],["Corte con barba",53],["Peinado hacia atrás",68],["Corte ejecutivo",15]]};
+var TEAM=[["Valeria","Directora creativa",47],["Camila","Estilista",32],["Daniel","Barbero",33],["Lucía","Maquillaje y uñas",44]];
 var PACKS=[["Día de novia","desde $180",["Prueba de peinado y maquillaje","Servicio el día del evento","Uñas en gel"]],["Día de spa","$95",["Hidratación profunda","Manicure y pedicure","Peinado final"]],["Experiencia caballero","$30",["Corte a medida","Arreglo de barba","Tratamiento capilar"]]];
-var PRODUCTS=[["Cuidado diario","Shampoo y acondicionador de línea profesional."],["Tratamientos","Mascarillas y ampollas para reparar y nutrir."],["Styling","Productos para peinar y proteger del calor."]];
-var TESTIMONIALS=[]; /* usa solo reseñas reales: [["Texto","Nombre"]] */
-var FAQ=[["¿Necesito reservar con anticipación?","Recomendamos reservar para asegurar tu horario, sobre todo los fines de semana."],["¿Cuánto dura un servicio de color?","Depende de la técnica. Te confirmamos el tiempo al reservar."],["¿Cómo puedo pagar?","Te indicamos los métodos disponibles al confirmar tu cita."],["¿Puedo cambiar mi cita?","Sí, avísanos con anticipación por WhatsApp."]];
+var Q=[{q:"¿Qué te gustaría mejorar?",o:[["Resequedad o daño","Hidratación profunda o botox capilar"],["Frizz y rebeldía","Keratina o alisado orgánico"],["Color y brillo","Balayage o mechas"],["Un cambio de look","Corte y peinado a tu medida"]]},
+{q:"¿Cómo es tu cabello?",o:[["Corto",""],["Medio",""],["Largo",""]]},
+{q:"¿Para qué lo necesitas?",o:[["El día a día",""],["Un evento especial",""],["Mi boda","Paquete Día de novia"]]}];
 /* ===== FIN DE LOS DATOS ===== */
 
-function el(t,c,x){var o=document.createElement(t);if(c)o.className=c;if(x!=null)o.textContent=x;return o}
 function $(i){return document.getElementById(i)}
-function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function el(t,c,x){var o=document.createElement(t);if(c)o.className=c;if(x!=null)o.textContent=x;return o}
 function wa(t){return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(t)}
+function ph(n,s){return "https://i.pravatar.cc/"+s+"?img="+n}
+function src(v,s){return typeof v==="number"?ph(v,s):v}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 var P={wa:'<path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-.8.8c-1-.4-2-1.4-2.4-2.4l.8-.8-1-2z"/>',
- fb:'<path fill="currentColor" stroke="none" d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.8c0-.9.3-1.6 1.7-1.6h1.6V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.5V13h2.9v8z"/>',
- ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/>',
- tt:'<path d="M14 3.5v11a3.8 3.8 0 1 1-3.8-3.8"/><path d="M14 3.5c.4 2.6 2.2 4.3 4.8 4.5"/>'};
+fb:'<path fill="currentColor" stroke="none" d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.8c0-.9.3-1.6 1.7-1.6h1.6V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.5V13h2.9v8z"/>',
+ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/>',
+tt:'<path d="M14 3.5v11a3.8 3.8 0 1 1-3.8-3.8"/><path d="M14 3.5c.4 2.6 2.2 4.3 4.8 4.5"/>'};
 function ico(n,s){return '<svg viewBox="0 0 24 24" width="'+(s||22)+'" height="'+(s||22)+'" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+P[n]+'</svg>'}
-function logoSvg(c1,c2){
-  var n=NAME.toUpperCase(),fs=Math.max(9,Math.min(16,Math.round(260/n.length*1.1)));
-  return '<svg class="lg" viewBox="0 0 300 130" role="img" aria-label="Logo de '+esc(NAME)+'">'+
-  '<circle cx="150" cy="46" r="38" fill="none" stroke="'+c2+'" stroke-width="1.2"/>'+
-  '<circle cx="150" cy="46" r="33" fill="none" stroke="'+c2+'" stroke-width=".5"/>'+
-  '<text x="150" y="62" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-size="44" font-weight="500" fill="'+c1+'">'+esc(INITIAL)+'</text>'+
-  '<path d="M62 46h38M200 46h38" stroke="'+c2+'" stroke-width=".8"/>'+
-  '<text x="150" y="108" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-size="'+fs+'" letter-spacing="4" fill="'+c1+'">'+esc(n)+'</text>'+
-  '<text x="150" y="124" text-anchor="middle" font-family="Jost,sans-serif" font-size="8" letter-spacing="5" fill="'+c2+'">'+esc(LOGO_SUB)+'</text></svg>';
-}
-function setLogo(id,c1,c2){
-  var b=$(id);b.innerHTML=logoSvg(c1,c2);
-  if(LOGO_IMG){var im=new Image();im.onload=function(){b.innerHTML="";im.className="lgimg";im.alt=NAME;b.appendChild(im)};im.src=LOGO_IMG}
-}
+function logoSvg(c1,c2){var n=NAME.toUpperCase(),fs=Math.max(9,Math.min(16,Math.round(286/n.length)));
+return '<svg class="lg" viewBox="0 0 300 130" role="img" aria-label="Logo de '+esc(NAME)+'"><circle cx="150" cy="46" r="38" fill="none" stroke="'+c2+'" stroke-width="1.2"/><circle cx="150" cy="46" r="33" fill="none" stroke="'+c2+'" stroke-width=".5"/><text x="150" y="62" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-size="44" fill="'+c1+'">'+esc(INITIAL)+'</text><path d="M62 46h38M200 46h38" stroke="'+c2+'" stroke-width=".8"/><text x="150" y="108" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-size="'+fs+'" letter-spacing="4" fill="'+c1+'">'+esc(n)+'</text><text x="150" y="124" text-anchor="middle" font-family="Jost,sans-serif" font-size="8" letter-spacing="5" fill="'+c2+'">'+esc(LOGO_SUB)+'</text></svg>'}
+function setLogo(id){var b=$(id);b.innerHTML=logoSvg("#ffffff","#d9bd8c");if(LOGO_IMG){var im=new Image();im.onload=function(){b.innerHTML="";im.className="lgimg";im.alt=NAME;b.appendChild(im)};im.src=LOGO_IMG}}
+function tabs(id,keys,fn){var box=$(id);keys.forEach(function(k,i){var b=el("button","tab",k);b.type="button";b.setAttribute("aria-pressed",i===0?"true":"false");
+b.onclick=function(){[].forEach.call(box.children,function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");fn(k)};box.appendChild(b)});fn(keys[0])}
 
-document.title=NAME;
-$("brand").textContent=NAME;$("kick").textContent=KICK;$("title").textContent=TITLE;$("sub").textContent=SUB;
+document.title=NAME;$("brand").textContent=NAME;$("kick").textContent=KICK;$("title").textContent=TITLE;$("sub").textContent=SUB;
 var hello="Hola, quiero reservar una cita en "+NAME;
 [].forEach.call(document.querySelectorAll("[data-wa]"),function(a){a.href=wa(hello)});
-$("fab").innerHTML=ico("wa",26);
-setLogo("heroLogo","#ffffff","#d9bd8c");setLogo("footLogo","#ffffff","#d9bd8c");
-if(HERO_IMG){var hi=new Image();hi.alt="";hi.onerror=function(){hi.remove()};hi.src=HERO_IMG;$("hero").insertBefore(hi,$("hero").firstChild)}
-$("aboutT").textContent=ABOUT_TITLE;
-ABOUT.forEach(function(t,i){$("about").appendChild(el("p",i===0?"lead":"",t))});
-if(SALON_IMG){var si=new Image();si.alt="Interior de "+NAME;si.loading="lazy";si.onerror=function(){$("aboutImg").remove()};si.src=SALON_IMG;$("aboutImg").appendChild(si)}
-PILLARS.forEach(function(p){var d=el("div");d.appendChild(el("b",null,p[0]));d.appendChild(el("span",null,p[1]));$("pillars").appendChild(d)});
+setLogo("heroLogo");setLogo("footLogo");
+$("aboutT").textContent=ABOUT_TITLE;ABOUT.forEach(function(t,i){$("about").appendChild(el("p",i===0?"lead":"",t))});
 
-function tabs(boxId,keys,onPick){
-  var box=$(boxId);
-  keys.forEach(function(k,i){
-    var b=el("button","tab",k);b.type="button";b.setAttribute("aria-pressed",i===0?"true":"false");
-    b.onclick=function(){[].forEach.call(box.children,function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");onPick(k)};
-    box.appendChild(b);
-  });
-  onPick(keys[0]);
-}
-tabs("svTabs",Object.keys(SERVICES),function(k){
-  var L=$("svList");L.innerHTML="";
-  SERVICES[k].forEach(function(s){
-    var a=el("a","svc");a.href=wa("Hola, quiero reservar: "+s[0]+" en "+NAME);a.target="_blank";a.rel="noopener";
-    var n=el("strong",null,s[0]);if(s[2]){n.appendChild(el("small",null,s[2]))}
-    a.appendChild(n);a.appendChild(el("span","dots"));a.appendChild(el("span","pr",s[1]));L.appendChild(a);
-  });
-});
-tabs("gTabs",Object.keys(GALLERY),function(k){
-  var G=$("gal");G.innerHTML="";
-  GALLERY[k].forEach(function(g){
-    var f=el("figure","tile"),im=new Image();im.alt=g[0]||("Trabajo de "+NAME);im.loading="lazy";
-    im.onerror=function(){f.remove();if(!G.children.length)G.appendChild(el("p","note","Estamos preparando nuestra galería de trabajos."))};
-    im.src=g[1];f.appendChild(im);if(g[0])f.appendChild(el("figcaption",null,g[0]));G.appendChild(f);
-  });
-});
-TEAM.forEach(function(m){
-  var d=el("div","mem"),pt=el("div","pt",m[0].charAt(0));
-  if(m[2]){var im=new Image();im.alt=m[0];im.loading="lazy";im.onerror=function(){im.remove()};im.src=m[2];pt.appendChild(im)}
-  d.appendChild(pt);d.appendChild(el("b",null,m[0]));d.appendChild(el("span",null,m[1]));$("team").appendChild(d);
-});
-STEPS.forEach(function(s,i){
-  var d=el("div","step");d.appendChild(el("i",null,String(i+1)));
-  var b=el("div");b.appendChild(el("b",null,s[0]));b.appendChild(el("span",null,s[1]));d.appendChild(b);$("steps").appendChild(d);
-});
-PACKS.forEach(function(p){
-  var d=el("div","pk");d.appendChild(el("h3",null,p[0]));d.appendChild(el("p","pp",p[1]));
-  var u=el("ul");p[2].forEach(function(x){u.appendChild(el("li",null,x))});d.appendChild(u);
-  var a=el("a","btn gold","Reservar este paquete");a.href=wa("Hola, quiero reservar el paquete "+p[0]+" en "+NAME);a.target="_blank";a.rel="noopener";
-  d.appendChild(a);$("packs").appendChild(d);
-});
-PRODUCTS.forEach(function(p){var d=el("div","prod");d.appendChild(el("b",null,p[0]));d.appendChild(el("span",null,p[1]));$("prods").appendChild(d)});
-if(TESTIMONIALS.length){$("resenas").hidden=false;TESTIMONIALS.forEach(function(t){var q=el("blockquote","quote");q.appendChild(el("p",null,t[0]));q.appendChild(el("cite",null,t[1]));$("quotes").appendChild(q)})}
-FAQ.forEach(function(f){var d=el("details");d.appendChild(el("summary",null,f[0]));d.appendChild(el("p",null,f[1]));$("faq").appendChild(d)});
+var vb=$("vid");
+function soon(){vb.innerHTML="";var d=el("div","soon");d.style.backgroundImage="url("+VIDEO_POSTER+")";d.appendChild(el("span",null,"Video de presentación próximamente"));vb.appendChild(d)}
+if(VIDEO_FILE){var v=document.createElement("video");v.controls=true;v.playsInline=true;v.preload="none";v.poster=VIDEO_POSTER;var so=document.createElement("source");so.src=VIDEO_FILE;so.onerror=soon;v.appendChild(so);vb.appendChild(v)}else soon();
+
+tabs("svTabs",Object.keys(SERVICES),function(k){var L=$("svList");L.innerHTML="";SERVICES[k].forEach(function(s){
+var a=el("a","svc");a.href=wa("Hola, quiero reservar: "+s[0]+" en "+NAME);a.target="_blank";a.rel="noopener";
+var n=el("strong",null,s[0]);if(s[2])n.appendChild(el("small",null,s[2]));
+a.appendChild(n);a.appendChild(el("span","dots"));a.appendChild(el("span","pr",s[1]));L.appendChild(a)})});
+tabs("gTabs",Object.keys(GALLERY),function(k){var G=$("gal");G.innerHTML="";GALLERY[k].forEach(function(g){
+var f=el("figure","tile"),im=new Image();im.alt=g[0];im.loading="lazy";im.src=src(g[1],500);f.appendChild(im);f.appendChild(el("figcaption",null,g[0]));G.appendChild(f)})});
+TEAM.forEach(function(m){var d=el("div","mem"),pt=el("div","pt",m[0].charAt(0));
+var im=new Image();im.alt=m[0];im.loading="lazy";im.onerror=function(){im.remove()};im.src=src(m[2],400);pt.appendChild(im);
+d.appendChild(pt);d.appendChild(el("b",null,m[0]));d.appendChild(el("span",null,m[1]));$("team").appendChild(d)});
+PACKS.forEach(function(p){var d=el("div","pk");d.appendChild(el("h3",null,p[0]));d.appendChild(el("p","pp",p[1]));
+var u=el("ul");p[2].forEach(function(x){u.appendChild(el("li",null,x))});d.appendChild(u);
+var a=el("a","btn gold","Reservar este paquete");a.href=wa("Hola, quiero reservar el paquete "+p[0]+" en "+NAME);a.target="_blank";a.rel="noopener";d.appendChild(a);$("packs").appendChild(d)});
+
+var ans=[],qi=0;
+function quiz(){var b=$("quiz");b.innerHTML="";
+if(qi>=Q.length){var r=el("div","res");r.appendChild(el("h3",null,"Tu look ideal"));
+r.appendChild(el("p",null,"Para "+ans[0][0].toLowerCase()+" te recomendamos: "+ans[0][1]+"."+(ans[2][1]?" Para tu ocasión: "+ans[2][1]+".":"")));
+var a=el("a","btn gold","Reservar mi diagnóstico");a.target="_blank";a.rel="noopener";
+a.href=wa("Hola, hice el diagnóstico en "+NAME+": quiero mejorar "+ans[0][0].toLowerCase()+", mi cabello es "+ans[1][0].toLowerCase()+" y lo necesito para "+ans[2][0].toLowerCase()+". Recomendado: "+ans[0][1]+".");
+r.appendChild(a);r.appendChild(document.createTextNode(" "));var again=el("button","btn ghost","Repetir");again.type="button";again.onclick=function(){ans=[];qi=0;quiz()};r.appendChild(again);b.appendChild(r);return}
+b.appendChild(el("p","prog","PREGUNTA "+(qi+1)+" DE "+Q.length));b.appendChild(el("p","qq",Q[qi].q));
+Q[qi].o.forEach(function(o){var x=el("button","opt",o[0]);x.type="button";x.onclick=function(){ans.push(o);qi++;quiz()};b.appendChild(x)})}
+quiz();
+
+var RK="rv_"+NAME,RV=[],stars=0;
+try{RV=JSON.parse(localStorage.getItem(RK)||"[]")}catch(e){RV=[]}
+function sx(n){return "★★★★★".slice(0,n)+"☆☆☆☆☆".slice(0,5-n)}
+function paint(){[].forEach.call($("pick").children,function(b,i){b.textContent=i<stars?"★":"☆";b.setAttribute("aria-pressed",i<stars?"true":"false")})}
+for(var i=1;i<=5;i++){(function(n){var b=el("button");b.type="button";b.setAttribute("aria-label",n+" estrellas");b.onclick=function(){stars=n;paint()};$("pick").appendChild(b)})(i)}
+paint();
+function renderRV(){var L=$("rvList");L.innerHTML="";
+if(!RV.length){$("avg").textContent="Sé la primera persona en dejar tu reseña.";return}
+var t=0;RV.forEach(function(r){t+=r.s});var m=t/RV.length;
+$("avg").innerHTML='<span class="stars">'+sx(Math.round(m))+'</span> '+m.toFixed(1).replace(".",",")+' de 5 · '+RV.length+(RV.length===1?" reseña":" reseñas");
+RV.slice().reverse().slice(0,6).forEach(function(r){var d=el("div","rv-i"),h=el("div");h.innerHTML='<span class="stars">'+sx(r.s)+'</span> ';h.appendChild(el("b",null,r.n));d.appendChild(h);if(r.t)d.appendChild(el("p",null,r.t));L.appendChild(d)})}
+renderRV();
+$("rSend").onclick=function(){var n=$("rName").value.trim(),t=$("rText").value.trim();
+if(!stars){$("rMsg").textContent="Elige tus estrellas.";return}
+if(!n){$("rMsg").textContent="Escribe tu nombre.";return}
+RV.push({s:stars,n:n.slice(0,40),t:t.slice(0,300)});try{localStorage.setItem(RK,JSON.stringify(RV))}catch(e){}
+$("rMsg").textContent="¡Gracias por tu reseña!";$("rName").value="";$("rText").value="";stars=0;paint();renderRV()};
 
 var sel=$("fSvc");
 Object.keys(SERVICES).forEach(function(k){var g=document.createElement("optgroup");g.label=k;SERVICES[k].forEach(function(s){var o=document.createElement("option");o.value=s[0];o.textContent=s[0]+" ("+s[1]+")";g.appendChild(o)});sel.appendChild(g)});
 HOURS_LIST.forEach(function(h){var o=document.createElement("option");o.value=h;o.textContent=h;$("fHour").appendChild(o)});
 $("fDate").min=new Date().toISOString().slice(0,10);
-$("send").onclick=function(){
-  var n=$("fName").value.trim(),d=$("fDate").value;
-  if(!n){$("msg").textContent="Escribe tu nombre para continuar.";return}
-  if(!d){$("msg").textContent="Elige el día de tu cita.";return}
-  $("msg").textContent="";
-  var p=d.split("-");
-  window.open(wa("Hola, soy "+n+". Quiero reservar "+sel.value+" el "+p[2]+"/"+p[1]+"/"+p[0]+" a las "+$("fHour").value+" en "+NAME+"."),"_blank");
-};
+$("send").onclick=function(){var n=$("fName").value.trim(),d=$("fDate").value;
+if(!n){$("msg").textContent="Escribe tu nombre para continuar.";return}
+if(!d){$("msg").textContent="Elige el día de tu cita.";return}
+$("msg").textContent="";var p=d.split("-");
+window.open(wa("Hola, soy "+n+". Quiero reservar "+sel.value+" el "+p[2]+"/"+p[1]+"/"+p[0]+" a las "+$("fHour").value+" en "+NAME+"."),"_blank")};
 $("hours").textContent=HOURS;$("addr").textContent=ADDRESS;
 $("map").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(ADDRESS);
-$("soc").innerHTML=[["wa",wa(hello),"WhatsApp"],["ig",IG,"Instagram"],["tt",TT,"TikTok"],["fb",FB,"Facebook"]].map(function(a){return '<a href="'+a[1]+'" target="_blank" rel="noopener" aria-label="'+a[2]+'">'+ico(a[0])+'</a>'}).join("");
 $("fnote").textContent=NAME+". Precios en dólares. Consulta disponibilidad por WhatsApp.";
+$("dock").innerHTML=[["fb",FB,"Facebook"],["ig",IG,"Instagram"],["tt",TT,"TikTok"],["wa",wa(hello),"WhatsApp"]].map(function(a){return '<a href="'+a[1]+'" target="_blank" rel="noopener" aria-label="'+a[2]+'">'+ico(a[0],22)+'</a>'}).join("");
+
+var rvs=document.querySelectorAll(".rv");
+if("IntersectionObserver"in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});[].forEach.call(rvs,function(s){io.observe(s)})}
+else{[].forEach.call(rvs,function(s){s.classList.add("in")})}
 </script>
 </body>
 </html>
