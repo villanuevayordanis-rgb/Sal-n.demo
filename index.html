@@ -6,128 +6,141 @@
 <title>Salón</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--plum:#22102a;--plum2:#3a1c47;--porc:#f7f0f1;--paper:#fffafa;--gold:#c9a66b;--rose:#b4707b;--ink:#22102a;--muted:#6f5a74;--line:rgba(34,16,42,.16);
+:root{--ink:#1c1220;--ivory:#faf6f1;--stone:#efe7df;--gold:#a8834c;--goldL:#d9bd8c;--muted:#6b5f66;--line:rgba(28,18,32,.16);
 --d:"Bodoni Moda",Georgia,"Times New Roman",serif;--s:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
-html{background:var(--porc);scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 100px)}
-body{margin:0;background:var(--porc);color:var(--ink);font:400 16px/1.6 var(--s)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--porc);z-index:40}
+html{background:var(--ivory);scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 92px)}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 16px/1.65 var(--s)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ivory);z-index:40}
 a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--porc);border-bottom:1px solid var(--line)}
-.r1{max-width:720px;margin:0 auto;padding:10px 20px 2px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.brand{font:500 1.15rem var(--d)}
-.pill{background:var(--plum);color:#fff;border-radius:999px;padding:8px 18px;font:500 .9rem var(--s)}
-.top nav{display:flex;gap:22px;overflow-x:auto;max-width:720px;margin:0 auto;padding:6px 20px 10px;scrollbar-width:none}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--ivory);border-bottom:1px solid var(--line)}
+.r1{max-width:760px;margin:0 auto;padding:10px 20px 2px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font:500 1.1rem var(--d);letter-spacing:.04em}
+.pill{border:1px solid var(--ink);padding:8px 18px;font:500 .78rem var(--s);letter-spacing:.14em;text-transform:uppercase}
+.top nav{display:flex;gap:22px;overflow-x:auto;max-width:760px;margin:0 auto;padding:6px 20px 10px;scrollbar-width:none}
 .top nav::-webkit-scrollbar{display:none}
-.top nav a{flex:none;font:500 .92rem var(--s);color:var(--muted)}
-.wrap{max-width:720px;margin:0 auto;padding:0 24px}
-.hero{background:radial-gradient(ellipse at 85% 0,rgba(201,166,107,.3),transparent 55%),linear-gradient(170deg,#22102a,#3a1c47 65%,#52264f);color:#fff;text-align:center;padding:52px 24px 68px}
-.kick{font:italic 400 1.2rem var(--d);color:var(--gold);margin:0 0 14px}
-.hero h1{font:500 clamp(2.6rem,13vw,4.6rem)/1.02 var(--d);margin:0 auto;max-width:12ch}
-.sub{max-width:34ch;margin:18px auto 0;color:#e7d6ea}
-.arch{position:relative;width:min(70%,300px);aspect-ratio:3/4;margin:38px auto 0;border-radius:999px 999px 16px 16px;overflow:hidden;background:linear-gradient(160deg,#dcaab1,#b4707b 55%,#7a3f56);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px #2c1535,0 0 0 9px var(--gold)}
-.arch span{font:400 7.5rem/1 var(--d);color:rgba(255,255,255,.92)}
-.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px}
-.btn{border-radius:999px;padding:14px 28px;font:500 1rem var(--s);border:1px solid var(--plum);background:none;color:var(--ink);cursor:pointer}
-.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--plum)}
-.btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}
-.btn.dark{background:var(--plum);color:#fff}
-.sec{padding:68px 0}
-.sec.dark{background:var(--plum);color:#f4e3e6}
-.sec.alt{background:var(--paper)}
-h2{font:500 2.1rem/1.1 var(--d);margin:0 0 8px}
+.top nav a{flex:none;font:400 .9rem var(--s);color:var(--muted)}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.hero{position:relative;min-height:600px;min-height:calc(100svh - 96px);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;
+background:radial-gradient(ellipse at 80% 0,rgba(217,189,140,.28),transparent 55%),linear-gradient(165deg,#1c1220,#33193d 60%,#4a2548);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,26,.55),rgba(20,10,26,.35) 40%,rgba(20,10,26,.78))}
+.hin{position:relative;z-index:2;padding:48px 24px;max-width:560px}
+.lgbox{width:min(240px,70%);margin:0 auto 26px}
+.lg{width:100%;height:auto;display:block}
+.lgimg{width:100%;height:auto;display:block;max-height:140px;object-fit:contain}
+.kick{font:italic 400 1.15rem var(--d);color:var(--goldL);margin:0 0 12px}
+.hero h1{font:500 clamp(2.3rem,11vw,3.9rem)/1.06 var(--d);margin:0}
+.sub{margin:18px auto 0;max-width:36ch;color:#eadbe9;font-weight:300}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.btn{padding:15px 30px;font:500 .8rem var(--s);letter-spacing:.15em;text-transform:uppercase;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;border-radius:2px}
+.btn.gold{background:var(--goldL);border-color:var(--goldL);color:#1c1220}
+.btn.ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn.dark{background:var(--ink);color:#fff}
+.sec{padding:76px 0}
+.sec.stone{background:var(--stone)}
+.sec.dark{background:var(--ink);color:#f1e4ee}
+h2{font:500 2.1rem/1.12 var(--d);margin:0 0 10px}
 .dark h2{color:#fff}
-.intro{margin:0 0 26px;color:var(--muted);max-width:46ch}
-.dark .intro{color:#cdb4d2}
-.about p{font:italic 400 1.35rem/1.45 var(--d);margin:0 0 28px}
-.pillars{display:grid;gap:20px}
+.intro{margin:0 0 28px;color:var(--muted);max-width:48ch}
+.dark .intro{color:#cdb8cd}
+.rule{width:44px;height:1px;background:var(--gold);margin:0 0 22px}
+.about-img{margin:0 0 30px}
+.about-img img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.about p{margin:0 0 18px}
+.about .lead{font:italic 400 1.4rem/1.4 var(--d)}
+.pillars{display:grid;gap:22px;margin-top:34px}
 .pillars div{border-top:1px solid var(--gold);padding-top:14px}
-.pillars b{display:block;font:500 1.25rem var(--d);margin-bottom:4px}
-.pillars span{color:var(--muted);font-size:.97rem}
-.tabs{display:flex;gap:8px;overflow-x:auto;margin:0 0 22px;scrollbar-width:none}
+.pillars b{display:block;font:500 1.2rem var(--d);margin-bottom:2px}
+.pillars span{color:var(--muted);font-size:.96rem}
+.tabs{display:flex;gap:24px;overflow-x:auto;margin:0 0 20px;border-bottom:1px solid var(--line);scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:none;border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:9px 18px;font:500 .93rem var(--s);cursor:pointer}
-.tab[aria-pressed="true"]{background:var(--plum);border-color:var(--plum);color:#fff}
-.svc{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.tab{flex:none;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);padding:10px 0;margin-bottom:-1px;font:500 .95rem var(--s);cursor:pointer}
+.tab[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--gold)}
+.svc{display:flex;align-items:baseline;gap:10px;padding:15px 0;border-bottom:1px solid var(--line)}
 .svc strong{font:500 1.08rem var(--s)}
-.svc small{display:block;color:var(--muted);font-size:.88rem;font-weight:400}
+.svc small{display:block;color:var(--muted);font-size:.88rem;font-weight:300}
 .dots{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-4px);min-width:14px}
 .pr{font:500 1.05rem var(--s);white-space:nowrap}
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .tile{margin:0}
-.ph{aspect-ratio:4/5;border-radius:10px;overflow:hidden;position:relative;display:flex;align-items:flex-end;justify-content:center}
-.ph svg{width:82%;height:auto;display:block}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tile figcaption{font:italic 400 1.05rem var(--d);margin-top:8px;text-align:center}
-.team{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.mem{text-align:center}
-.av{width:100%;aspect-ratio:1;border-radius:50%;max-width:150px;margin:0 auto 10px;background:linear-gradient(150deg,#dcaab1,#7a3f56);display:flex;align-items:center;justify-content:center;font:400 2.6rem var(--d);color:#fff;position:relative;overflow:hidden}
-.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mem b{display:block;font:500 1.2rem var(--d)}
-.mem span{color:var(--muted);font-size:.9rem}
-.pk{border:1px solid rgba(201,166,107,.55);border-radius:14px;padding:24px;margin-bottom:16px}
+.tile img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#e6dbd1}
+.tile figcaption{font:italic 400 1rem var(--d);margin-top:6px;text-align:center}
+.note{grid-column:1/-1;color:var(--muted);text-align:center;margin:10px 0}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pt{position:relative;aspect-ratio:3/4;background:linear-gradient(165deg,#33193d,#1c1220);display:flex;align-items:center;justify-content:center;font:400 3.4rem var(--d);color:var(--goldL);overflow:hidden}
+.pt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mem b{display:block;font:500 1.2rem var(--d);margin-top:10px}
+.mem span{color:var(--muted);font-size:.92rem}
+.steps{display:grid;gap:22px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.step i{font:italic 400 1.8rem/1 var(--d);color:var(--gold);font-style:normal}
+.step b{display:block;font:500 1.2rem var(--d)}
+.step span{color:var(--muted)}
+.pk{border:1px solid rgba(217,189,140,.5);padding:26px;margin-bottom:16px}
 .pk h3{font:500 1.5rem var(--d);margin:0;color:#fff}
-.pk .pp{font:italic 400 1.2rem var(--d);color:var(--gold);margin:2px 0 12px}
-.pk ul{margin:0 0 18px;padding-left:18px;color:#e6d3ea}
+.pk .pp{font:italic 400 1.2rem var(--d);color:var(--goldL);margin:2px 0 12px}
+.pk ul{margin:0 0 20px;padding-left:18px;color:#e6d3e4}
 .prod{padding:18px 0;border-bottom:1px solid var(--line)}
 .prod:last-child{border-bottom:0}
 .prod b{display:block;font:500 1.3rem var(--d)}
 .prod span{color:var(--muted)}
-.quote{margin:0 0 22px;padding:0 0 22px;border-bottom:1px solid var(--line)}
-.quote p{font:italic 400 1.3rem/1.4 var(--d);margin:0 0 8px}
+.quote{margin:0 0 24px;padding:0 0 24px;border-bottom:1px solid var(--line)}
+.quote p{font:italic 400 1.3rem/1.45 var(--d);margin:0 0 8px}
 .quote cite{font-style:normal;color:var(--muted);font-size:.92rem}
 details{border-bottom:1px solid var(--line);padding:16px 0}
 summary{font:500 1.05rem var(--s);cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 details p{margin:10px 0 0;color:var(--muted)}
 .form{display:grid;gap:14px}
-.form label{display:grid;gap:6px;font:500 .92rem var(--s);color:#e6d3ea}
-.form select,.form input{width:100%;padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:#2e1738;color:#fff;font:400 1rem var(--s)}
+.form label{display:grid;gap:6px;font:500 .9rem var(--s);color:#e6d3e4}
+.form select,.form input{width:100%;padding:14px;border-radius:2px;border:1px solid rgba(255,255,255,.28);background:#2a1833;color:#fff;font:400 1rem var(--s)}
 .form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-#msg{min-height:1.4em;color:var(--gold);margin:0}
+#msg{min-height:1.4em;color:var(--goldL);margin:0}
 .info{text-align:center}
 .info p{margin:6px 0}
-.soc{display:flex;gap:12px;justify-content:center;margin:24px 0 8px}
-.soc a{width:46px;height:46px;border-radius:50%;border:1px solid var(--plum);display:flex;align-items:center;justify-content:center}
-footer{background:var(--plum);color:#cdb4d2;text-align:center;font-size:.86rem;padding:28px 24px 100px}
-footer b{display:block;font:500 1.2rem var(--d);color:#fff;margin-bottom:4px}
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;z-index:35}
+.soc{display:flex;gap:12px;justify-content:center;margin:26px 0 8px}
+.soc a{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center}
+footer{background:var(--ink);color:#cdb8cd;text-align:center;font-size:.86rem;padding:40px 24px 100px}
+footer .lgbox{width:min(200px,60%);margin-bottom:14px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:54px;height:54px;border-radius:50%;background:var(--ink);color:var(--goldL);border:1px solid var(--goldL);display:flex;align-items:center;justify-content:center;z-index:35}
 @media(min-width:760px){.gal{grid-template-columns:repeat(3,1fr)}.team{grid-template-columns:repeat(4,1fr)}.pillars{grid-template-columns:repeat(3,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="top"><div class="r1"><span class="brand" id="brand"></span><a class="pill" data-wa target="_blank" rel="noopener">Reservar</a></div>
-<nav><a href="#salon">El salón</a><a href="#servicios">Servicios</a><a href="#galeria">Cortes</a><a href="#equipo">Equipo</a><a href="#paquetes">Paquetes</a><a href="#reservar">Reserva</a><a href="#contacto">Contacto</a></nav></div>
+<nav><a href="#salon">El salón</a><a href="#servicios">Servicios</a><a href="#galeria">Trabajos</a><a href="#equipo">Equipo</a><a href="#visita">Tu visita</a><a href="#paquetes">Paquetes</a><a href="#reservar">Reserva</a><a href="#contacto">Contacto</a></nav></div>
 
-<header class="hero">
+<header class="hero" id="hero"><div class="hin">
+  <div class="lgbox" id="heroLogo"></div>
   <p class="kick" id="kick"></p>
   <h1 id="title"></h1>
   <p class="sub" id="sub"></p>
-  <div class="arch" id="arch"></div>
-  <div class="btns"><a class="btn gold" data-wa target="_blank" rel="noopener">Reservar por WhatsApp</a><a class="btn ghost" href="#servicios">Ver servicios</a></div>
-</header>
+  <div class="btns"><a class="btn gold" data-wa target="_blank" rel="noopener">Reservar cita</a><a class="btn ghost" href="#servicios">Ver servicios</a></div>
+</div></header>
 
-<section class="sec alt about" id="salon"><div class="wrap"><h2>El salón</h2><p class="intro" id="aboutIntro"></p><p id="about"></p><div class="pillars" id="pillars"></div></div></section>
+<section class="sec about" id="salon"><div class="wrap"><h2 id="aboutT"></h2><div class="rule"></div><div class="about-img" id="aboutImg"></div><div id="about"></div><div class="pillars" id="pillars"></div></div></section>
 
-<section class="sec" id="servicios"><div class="wrap"><h2>Servicios</h2><p class="intro">Elige una categoría y toca un servicio para reservarlo por WhatsApp.</p><div class="tabs" id="svTabs"></div><div id="svList"></div></div></section>
+<section class="sec stone" id="servicios"><div class="wrap"><h2>Servicios</h2><p class="intro">Elige una categoría y toca un servicio para reservarlo por WhatsApp.</p><div class="tabs" id="svTabs"></div><div id="svList"></div></div></section>
 
-<section class="sec alt" id="galeria"><div class="wrap"><h2>Nuestros cortes</h2><p class="intro">Cabello de mujer y de hombre, trabajado a medida.</p><div class="tabs" id="gTabs"></div><div class="gal" id="gal"></div></div></section>
+<section class="sec" id="galeria"><div class="wrap"><h2>Nuestros trabajos</h2><p class="intro">Cabello de mujer y de hombre, trabajado a medida.</p><div class="tabs" id="gTabs"></div><div class="gal" id="gal"></div></div></section>
 
-<section class="sec" id="equipo"><div class="wrap"><h2>El equipo</h2><p class="intro">Manos expertas para cada tipo de cabello.</p><div class="team" id="team"></div></div></section>
+<section class="sec stone" id="equipo"><div class="wrap"><h2>El equipo</h2><p class="intro">Profesionales que escuchan antes de crear.</p><div class="team" id="team"></div></div></section>
 
-<section class="sec dark" id="paquetes"><div class="wrap"><h2>Paquetes</h2><p class="intro">Experiencias completas, pensadas para ocasiones especiales.</p><div id="packs"></div></div></section>
+<section class="sec" id="visita"><div class="wrap"><h2>Tu visita</h2><p class="intro">Así cuidamos cada detalle, de principio a fin.</p><div class="steps" id="steps"></div></div></section>
 
-<section class="sec alt"><div class="wrap"><h2>Productos profesionales</h2><p class="intro">Lleva a casa el cuidado del salón.</p><div id="prods"></div></div></section>
+<section class="sec dark" id="paquetes"><div class="wrap"><h2>Paquetes</h2><p class="intro">Experiencias completas para ocasiones especiales.</p><div id="packs"></div></div></section>
+
+<section class="sec stone"><div class="wrap"><h2>Productos profesionales</h2><p class="intro">Lleva a casa el cuidado del salón.</p><div id="prods"></div></div></section>
 
 <section class="sec" id="resenas" hidden><div class="wrap"><h2>Lo que dicen nuestras clientas</h2><div id="quotes"></div></div></section>
 
-<section class="sec alt"><div class="wrap"><h2>Preguntas frecuentes</h2><div id="faq"></div></div></section>
+<section class="sec stone"><div class="wrap"><h2>Preguntas frecuentes</h2><div id="faq"></div></div></section>
 
 <section class="sec dark" id="reservar"><div class="wrap"><h2>Reserva tu cita</h2><p class="intro">Completa los datos y se abrirá WhatsApp con tu solicitud lista para enviar.</p>
 <div class="form">
@@ -142,59 +155,74 @@ footer b{display:block;font:500 1.2rem var(--d);color:#fff;margin-bottom:4px}
 <div class="btns"><a class="btn dark" id="map" target="_blank" rel="noopener">Cómo llegar</a></div>
 <div class="soc" id="soc"></div></div></section>
 
-<footer><b id="fname"></b><span id="fnote"></span></footer>
+<footer><div class="lgbox" id="footLogo"></div><span id="fnote"></span></footer>
 <a class="fab" data-wa id="fab" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp"></a>
 
 <script>
 /* ===== DATOS DEL SALÓN: cambia todo esto para cada cliente ===== */
-var NAME="Aurea Salón & Spa",INITIAL="A",KICK="Cuenca, Ecuador",
-TITLE="Tu cabello, una obra de arte",
-SUB="Color, corte y cuidado de lujo en un espacio hecho para ti.",
+var NAME="Aurea Salón & Spa",INITIAL="A",LOGO_SUB="ESTILISMO Y BELLEZA",KICK="Cuenca, Ecuador",
+TITLE="El arte de cuidar tu cabello",
+SUB="Corte, color y tratamientos de alta peluquería, en un espacio pensado para ti.",
 PHONE="593999999999",IG="https://instagram.com/tusalon",TT="https://tiktok.com/@tusalon",FB="https://facebook.com/tusalon",
 ADDRESS="Calle principal y secundaria, Cuenca, Ecuador",HOURS="Lunes a sábado, 10:00 a 19:00",
 HOURS_LIST=["10:00","11:00","12:00","13:00","14:00","15:00","16:00","17:00","18:00"],
-HERO_IMG="",   /* foto del arco, ej. "portada.jpg" */
-ABOUT_INTRO="Belleza con detalle, en cada visita.",
-ABOUT="Un salón donde el cabello se cuida con técnica, buenos productos y tiempo para escucharte.",
-PILLARS=[["Productos profesionales","Líneas de salón para proteger tu cabello."],["Atención personalizada","Cada servicio se diseña a tu medida."],["Un espacio para ti","Un ambiente cómodo para desconectarte."]];
+HERO_IMG="portada.jpg",SALON_IMG="salon.jpg",LOGO_IMG="logo.png";
+var ABOUT_TITLE="Un salón hecho para ti";
+var ABOUT=["En Aurea creemos que el cabello es una forma de expresión. Por eso cada visita comienza con una conversación: queremos entender tu estilo, tu rutina y lo que buscas antes de tomar las tijeras o preparar un color.",
+"Trabajamos con productos de línea profesional y técnicas actuales de corte, color y tratamiento, adaptadas a cada tipo de cabello. El resultado es un look que se ve natural, se mantiene fácil en casa y habla de ti.",
+"Nuestro espacio está pensado para que te relajes: atención cercana, tiempos cuidados y un ambiente tranquilo para que cada servicio sea una pausa en tu día."];
+var PILLARS=[["Productos profesionales","Líneas de salón para proteger y cuidar tu cabello."],["Atención personalizada","Cada servicio se diseña a tu medida."],["Un espacio para ti","Un ambiente cómodo para desconectarte."]];
 var SERVICES={
  "Cabello":[["Corte dama","$15","Lavado y secado incluidos"],["Corte caballero","$8",""],["Peinado","$18",""],["Tinte de raíz","$30",""],["Mechas","desde $70",""],["Balayage","desde $90","Técnica de color natural"]],
  "Tratamientos":[["Hidratación profunda","$25",""],["Botox capilar","$45",""],["Keratina","desde $60",""],["Alisado orgánico","desde $80",""]],
  "Maquillaje":[["Maquillaje social","$30",""],["Peinado y maquillaje","$45",""],["Maquillaje de novia","desde $80","Con prueba previa"]],
  "Uñas":[["Manicure","$10",""],["Pedicure","$12",""],["Esmaltado en gel","$18",""],["Uñas acrílicas","$25",""]]};
-/* GALERÍA: ["nombre del corte","foto.jpg"]. Si dejas la foto vacía, se muestra una ilustración. */
+/* GALERÍA: ["texto opcional","archivo.jpg"]. Sube las fotos con estos nombres y aparecen solas. */
 var GALLERY={
- "Mujeres":[["Balayage miel",""],["Melena larga en capas",""],["Bob moderno",""],["Ondas suaves",""],["Castaño chocolate",""],["Rubio perlado",""]],
- "Hombres":[["Corte clásico",""],["Fade moderno",""],["Texturizado",""],["Corte con barba",""],["Peinado hacia atrás",""],["Corte ejecutivo",""]]};
-var TEAM=[["Valeria","Directora y colorista",""],["Camila","Estilista",""],["Daniel","Barbero",""],["Lucía","Maquillaje y uñas",""]];
+ "Mujeres":[["","mujer1.jpg"],["","mujer2.jpg"],["","mujer3.jpg"],["","mujer4.jpg"],["","mujer5.jpg"],["","mujer6.jpg"]],
+ "Hombres":[["","hombre1.jpg"],["","hombre2.jpg"],["","hombre3.jpg"],["","hombre4.jpg"],["","hombre5.jpg"],["","hombre6.jpg"]]};
+var TEAM=[["Valeria","Directora creativa","equipo1.jpg"],["Camila","Estilista","equipo2.jpg"],["Daniel","Barbero","equipo3.jpg"],["Lucía","Maquillaje y uñas","equipo4.jpg"]];
+var STEPS=[["Consulta","Escuchamos lo que buscas y evaluamos tu tipo de cabello."],["Diagnóstico","Elegimos las técnicas y los productos adecuados para ti."],["Servicio","Trabajamos con calma y atención al detalle."],["Cuidado en casa","Te recomendamos cómo mantener el resultado."]];
 var PACKS=[["Día de novia","desde $180",["Prueba de peinado y maquillaje","Servicio el día del evento","Uñas en gel"]],["Día de spa","$95",["Hidratación profunda","Manicure y pedicure","Peinado final"]],["Experiencia caballero","$30",["Corte a medida","Arreglo de barba","Tratamiento capilar"]]];
 var PRODUCTS=[["Cuidado diario","Shampoo y acondicionador de línea profesional."],["Tratamientos","Mascarillas y ampollas para reparar y nutrir."],["Styling","Productos para peinar y proteger del calor."]];
-var TESTIMONIALS=[]; /* formato: [["Texto de la reseña","Nombre"]] usa solo reseñas reales */
-var FAQ=[["¿Necesito reservar con anticipación?","Recomendamos reservar para asegurar tu horario, sobre todo los fines de semana."],["¿Cuánto dura un servicio de color?","Depende de la técnica. Te confirmamos el tiempo al reservar."],["¿Cómo pago?","Aceptamos los métodos indicados por el salón al momento de tu cita."],["¿Puedo cambiar mi cita?","Sí, avísanos con anticipación por WhatsApp."]];
+var TESTIMONIALS=[]; /* usa solo reseñas reales: [["Texto","Nombre"]] */
+var FAQ=[["¿Necesito reservar con anticipación?","Recomendamos reservar para asegurar tu horario, sobre todo los fines de semana."],["¿Cuánto dura un servicio de color?","Depende de la técnica. Te confirmamos el tiempo al reservar."],["¿Cómo puedo pagar?","Te indicamos los métodos disponibles al confirmar tu cita."],["¿Puedo cambiar mi cita?","Sí, avísanos con anticipación por WhatsApp."]];
 /* ===== FIN DE LOS DATOS ===== */
 
 function el(t,c,x){var o=document.createElement(t);if(c)o.className=c;if(x!=null)o.textContent=x;return o}
 function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function wa(t){return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(t)}
 var P={wa:'<path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-.8.8c-1-.4-2-1.4-2.4-2.4l.8-.8-1-2z"/>',
  fb:'<path fill="currentColor" stroke="none" d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.8c0-.9.3-1.6 1.7-1.6h1.6V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.5V13h2.9v8z"/>',
  ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/>',
  tt:'<path d="M14 3.5v11a3.8 3.8 0 1 1-3.8-3.8"/><path d="M14 3.5c.4 2.6 2.2 4.3 4.8 4.5"/>'};
 function ico(n,s){return '<svg viewBox="0 0 24 24" width="'+(s||22)+'" height="'+(s||22)+'" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+P[n]+'</svg>'}
-var SK="#f1d5cc",SH='<path d="M20 150C24 124 44 116 60 116C76 116 96 124 100 150Z" fill="rgba(255,255,255,.6)"/>';
-function fem(c){return '<svg viewBox="0 0 120 150" aria-hidden="true"><path d="M60 12C34 12 24 34 26 62C27 86 20 106 12 134L108 134C100 106 93 86 94 62C96 34 86 12 60 12Z" fill="'+c+'"/>'+SH+'<rect x="52" y="86" width="16" height="30" fill="#e8c9bf"/><ellipse cx="60" cy="64" rx="20" ry="25" fill="'+SK+'"/><path d="M38 60C42 32 78 32 82 60C70 46 50 46 38 60Z" fill="'+c+'"/></svg>'}
-function mal(c){return '<svg viewBox="0 0 120 150" aria-hidden="true">'+SH+'<rect x="52" y="90" width="16" height="28" fill="#e8c9bf"/><ellipse cx="60" cy="66" rx="21" ry="26" fill="'+SK+'"/><path d="M38 62C35 34 54 27 62 27C78 27 87 40 82 62C80 52 76 46 60 46C46 46 40 52 38 62Z" fill="'+c+'"/></svg>'}
-var HC=["#3b2314","#c28a4a","#1d1520","#8a4b2f","#d8b27a","#5a2d3a"],BG=[["#f3dfe3","#dcaab1"],["#e9e0f1","#bfa9d6"],["#f6ead9","#dcc08f"]];
+function logoSvg(c1,c2){
+  var n=NAME.toUpperCase(),fs=Math.max(9,Math.min(16,Math.round(260/n.length*1.1)));
+  return '<svg class="lg" viewBox="0 0 300 130" role="img" aria-label="Logo de '+esc(NAME)+'">'+
+  '<circle cx="150" cy="46" r="38" fill="none" stroke="'+c2+'" stroke-width="1.2"/>'+
+  '<circle cx="150" cy="46" r="33" fill="none" stroke="'+c2+'" stroke-width=".5"/>'+
+  '<text x="150" y="62" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-size="44" font-weight="500" fill="'+c1+'">'+esc(INITIAL)+'</text>'+
+  '<path d="M62 46h38M200 46h38" stroke="'+c2+'" stroke-width=".8"/>'+
+  '<text x="150" y="108" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-size="'+fs+'" letter-spacing="4" fill="'+c1+'">'+esc(n)+'</text>'+
+  '<text x="150" y="124" text-anchor="middle" font-family="Jost,sans-serif" font-size="8" letter-spacing="5" fill="'+c2+'">'+esc(LOGO_SUB)+'</text></svg>';
+}
+function setLogo(id,c1,c2){
+  var b=$(id);b.innerHTML=logoSvg(c1,c2);
+  if(LOGO_IMG){var im=new Image();im.onload=function(){b.innerHTML="";im.className="lgimg";im.alt=NAME;b.appendChild(im)};im.src=LOGO_IMG}
+}
 
 document.title=NAME;
 $("brand").textContent=NAME;$("kick").textContent=KICK;$("title").textContent=TITLE;$("sub").textContent=SUB;
 var hello="Hola, quiero reservar una cita en "+NAME;
 [].forEach.call(document.querySelectorAll("[data-wa]"),function(a){a.href=wa(hello)});
-$("fab").innerHTML=ico("wa",30);
-var arch=$("arch");
-if(HERO_IMG){var hi=el("img");hi.src=HERO_IMG;hi.alt=NAME;hi.onerror=function(){hi.remove()};arch.appendChild(hi)}
-arch.appendChild(el("span",null,INITIAL));
-$("aboutIntro").textContent=ABOUT_INTRO;$("about").textContent=ABOUT;
+$("fab").innerHTML=ico("wa",26);
+setLogo("heroLogo","#ffffff","#d9bd8c");setLogo("footLogo","#ffffff","#d9bd8c");
+if(HERO_IMG){var hi=new Image();hi.alt="";hi.onerror=function(){hi.remove()};hi.src=HERO_IMG;$("hero").insertBefore(hi,$("hero").firstChild)}
+$("aboutT").textContent=ABOUT_TITLE;
+ABOUT.forEach(function(t,i){$("about").appendChild(el("p",i===0?"lead":"",t))});
+if(SALON_IMG){var si=new Image();si.alt="Interior de "+NAME;si.loading="lazy";si.onerror=function(){$("aboutImg").remove()};si.src=SALON_IMG;$("aboutImg").appendChild(si)}
 PILLARS.forEach(function(p){var d=el("div");d.appendChild(el("b",null,p[0]));d.appendChild(el("span",null,p[1]));$("pillars").appendChild(d)});
 
 function tabs(boxId,keys,onPick){
@@ -216,19 +244,20 @@ tabs("svTabs",Object.keys(SERVICES),function(k){
 });
 tabs("gTabs",Object.keys(GALLERY),function(k){
   var G=$("gal");G.innerHTML="";
-  GALLERY[k].forEach(function(g,i){
-    var f=el("figure","tile"),ph=el("div","ph"),bg=BG[i%3];
-    ph.style.background="linear-gradient(160deg,"+bg[0]+","+bg[1]+")";
-    if(g[1]){var im=el("img");im.src=g[1];im.alt=g[0];im.loading="lazy";im.onerror=function(){im.remove()};ph.appendChild(im)}
-    ph.insertAdjacentHTML("beforeend",k==="Hombres"?mal(HC[i%6]):fem(HC[i%6]));
-    f.appendChild(ph);f.appendChild(el("figcaption",null,g[0]));G.appendChild(f);
+  GALLERY[k].forEach(function(g){
+    var f=el("figure","tile"),im=new Image();im.alt=g[0]||("Trabajo de "+NAME);im.loading="lazy";
+    im.onerror=function(){f.remove();if(!G.children.length)G.appendChild(el("p","note","Estamos preparando nuestra galería de trabajos."))};
+    im.src=g[1];f.appendChild(im);if(g[0])f.appendChild(el("figcaption",null,g[0]));G.appendChild(f);
   });
 });
 TEAM.forEach(function(m){
-  var d=el("div","mem"),av=el("div","av");
-  if(m[2]){var im=el("img");im.src=m[2];im.alt=m[0];im.onerror=function(){im.remove()};av.appendChild(im)}
-  av.appendChild(document.createTextNode(m[0].charAt(0)));
-  d.appendChild(av);d.appendChild(el("b",null,m[0]));d.appendChild(el("span",null,m[1]));$("team").appendChild(d);
+  var d=el("div","mem"),pt=el("div","pt",m[0].charAt(0));
+  if(m[2]){var im=new Image();im.alt=m[0];im.loading="lazy";im.onerror=function(){im.remove()};im.src=m[2];pt.appendChild(im)}
+  d.appendChild(pt);d.appendChild(el("b",null,m[0]));d.appendChild(el("span",null,m[1]));$("team").appendChild(d);
+});
+STEPS.forEach(function(s,i){
+  var d=el("div","step");d.appendChild(el("i",null,String(i+1)));
+  var b=el("div");b.appendChild(el("b",null,s[0]));b.appendChild(el("span",null,s[1]));d.appendChild(b);$("steps").appendChild(d);
 });
 PACKS.forEach(function(p){
   var d=el("div","pk");d.appendChild(el("h3",null,p[0]));d.appendChild(el("p","pp",p[1]));
@@ -255,7 +284,7 @@ $("send").onclick=function(){
 $("hours").textContent=HOURS;$("addr").textContent=ADDRESS;
 $("map").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(ADDRESS);
 $("soc").innerHTML=[["wa",wa(hello),"WhatsApp"],["ig",IG,"Instagram"],["tt",TT,"TikTok"],["fb",FB,"Facebook"]].map(function(a){return '<a href="'+a[1]+'" target="_blank" rel="noopener" aria-label="'+a[2]+'">'+ico(a[0])+'</a>'}).join("");
-$("fname").textContent=NAME;$("fnote").textContent="Precios en dólares. Consulta disponibilidad por WhatsApp.";
+$("fnote").textContent=NAME+". Precios en dólares. Consulta disponibilidad por WhatsApp.";
 </script>
 </body>
 </html>
